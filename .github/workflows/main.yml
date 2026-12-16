@@ -1,0 +1,10 @@
+isms-tracker/
+├── app.py            Flask routes, permissions, request handling
+├── db.py             Data access, risk scoring, readiness statistics, history
+├── annex_a.py        The 93 Annex A controls and clauses 4–10
+├── schema.sql        Relational schema
+├── seed.py           Database creation and worked example
+├── test_app.py       pytest suite (runs on a throwaway database)
+├── uploads/          Evidence files, created on first upload (not in git)
+├── templates/        Jinja2 templates
+└── static/css/       Stylesheet (light and dark themes)
